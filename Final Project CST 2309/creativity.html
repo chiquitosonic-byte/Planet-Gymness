@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Planet Gymness</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/x-icon" href="favicon.png">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
+</head>
+<body>
+   <header class="site-header">
+      <figure class="hero">
+         <img src="images/modern-gym-interior.jpg" alt="gym interior with weights">
+         <figcaption>Build strength. Build confidence.</figcaption>
+      </figure>
+
+      <div class="header-info">
+         <img class="logo" src="images/gym-logo.png" alt="gym logo">
+
+         <h1>Planet Gymness</h1>
+         <p>Become Stronger Everyday</p>
+         <nav>
+            <a href="index.html">About Us</a>
+            <a href="register.html">Register</a>
+            <a href="creativity.html" class="active">Settings</a>
+         </nav>
+      </div>
+   </header>
+   <main>
+     <section class="page-title">
+      <h2>Creativity and Settings</h2>
+     </section>
+     <div class="two-columns">
+
+     <section class="gray-panel">
+     <h2>Customize Your Experience</h2>
+     <p>Simply click the switch to change the website to dark mode for a more comfortable viewing experience.</p>
+     <p>Your preference will be saved when you visit other pages on our website.</p>
+     </section>
+
+     <section class="panel theme-panel">
+      <h2>Dark Mode</h2>
+      <div class="theme-control">
+       <span>OFF</span>
+       <label class="switch">
+       <input type="checkbox" id="dark-mode-toggle" aria-label="Enable dark mode">
+       <span class="slider"></span>
+       </label>
+       <span>ON</span>
+      </div>
+
+       <p id="theme-status">Light mode is enabled.</p>
+      </section>
+     </div>
+
+     <div class="two-columns">
+      <section class="gray-panel">
+       <h2>Our Community</h2>
+
+       <p>Planet Gymness is more than just a gym. We believe that building a strong community is just as important as building physical strength.</p>
+       <p>We organize community workouts, charity events, and group training sessions to encourage people to stay active and support one another.</p>
+       <p>Everyone is welcome to participate regardless of their fitness level or experience.</p>
+      </section>
+      <section class="panel">
+       <h2>Community Highlights</h2>
+       <p>Use the buttons to explore photos of our community activities.</p>
+
+       <div class="slideshow">
+        <img class="slide"src="images/community-outdoor-workout.jpg" alt="Community members exercising together outdoors">
+        <img class="slide" src="images/gym-charity-event.png" alt="Gym members participating in a community charity event">
+        <img class="slide"src="images/community-group-training.pnsg" alt="Group of community members training together at the gym">
+
+       <div class="slide-controls">
+        <button type="button" class="previous">Previous</button>
+        <button type="button" class="next">Next</button>
+       </div>
+      </div>
+     </section>
+     </div>
+    <section class="panel">
+     <h2>Feedback Form</h2> 
+     <p>Help us improve your gym experience by sharing your suggestions.</p>
+     <form id="feedback-form" novalidate>
+
+     <fieldset>
+      <legend>Feedback Categories</legend>
+      <p>Select all categories that apply.</p>
+      <div class="feedback-categories">
+
+      <label>
+       <input type="checkbox" name="category" value="equipment">Gym Equipment</label>
+      <label>
+       <input type="checkbox" name="category" value="cleanliness">Cleanliness</label>
+      <label>
+       <input type="checkbox" name="category" value="staff">Staff</label>
+      <label>
+       <input type="checkbox" name="category" value="programs">Fitness Programs</label>
+      <label>
+       <input type="checkbox" name="category" value="website">Website</label>
+      <label>
+       <input type="checkbox" name="category" value="other">Other</label>
+     </div>
+    </fieldset>
+
+    <label for="feedback">Your Feedback</label>
+     <textarea id="feedback" name="feedback" rows="6" placeholder="Tell us how we can improve..." required></textarea>
+     <div id="feedback-message" role="status"></div>
+     <div class="form-buttons">
+      <button type="submit">Submit Feedback</button>
+      <button type="reset" class="secondary-button">Clear</button>
+     </div>
+    </form>
+   </section>
+  </main>
+<footer>  
+ <p>For any concerns, contact us.</p>
+ <p><a href="tel:+17185550142">(718) 555-0142</a></p>
+ <p>&copy; 2026 Planet Gymness</p>
+</footer>
+
+</body>
+</html>
